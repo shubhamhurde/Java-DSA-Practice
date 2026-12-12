@@ -1,0 +1,1 @@
+//Find  a pair with a given difference in a sorted array
