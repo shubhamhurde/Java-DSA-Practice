@@ -49,4 +49,4 @@ class Demo55
 
         System.out.println("Count of subarrays: " + result);
     }
-}
+}         

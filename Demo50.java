@@ -20,7 +20,7 @@ class Demo50
                   leftMax = height[left];
                }
                else
-               {
+               { 
                   water += leftMax - height[left];
                }
                left++;

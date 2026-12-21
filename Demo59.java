@@ -10,7 +10,7 @@ class Demo59
         
         int left = 0;
         int right = arr.length-1;      
- 
+ 	
         int index = arr.length-1;
   
         while(left < right)

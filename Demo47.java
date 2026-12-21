@@ -20,7 +20,7 @@ class Demo47
                            nums[i], nums[j], nums[k]
                        );
                     
-                            result.add(triplet);    
+                            result.add(triplet);      
                     }
                  }
             }
