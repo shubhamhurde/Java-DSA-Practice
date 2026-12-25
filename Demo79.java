@@ -28,7 +28,7 @@ class Demo79
           }
           result += consonents + vowels;
 
-             if(i < words.length-1)
+             if(i < words.length-1) 
              {
                 result += " ";
              }

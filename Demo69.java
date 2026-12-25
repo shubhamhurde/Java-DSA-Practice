@@ -5,7 +5,7 @@ class Demo69
    {
       String str = "Hello";
       
-      if(str != null && str.length() > 1)
+      if(str != null && str.length()	 > 1)
       {
          char lastChar = str.charAt(str.length()-1);
          String restOfString = str.substring(0, str.length()-1);

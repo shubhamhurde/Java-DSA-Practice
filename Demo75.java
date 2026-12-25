@@ -5,7 +5,7 @@ class Demo75
    {
       String str = "Hello World Java Programming";
    
-      String[] words = str.split(" ");
+      String[] words = str.split("\\s+");
        System.out.println("Total words: " + words.length);
    }
 }
