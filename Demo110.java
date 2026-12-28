@@ -7,19 +7,24 @@ class Demo110
         int temp = n;
 
         int last = n % 10;
-        int first = n;
 
-        int div = 1;
+        int count = 1;
 
-        while(first >= 10)
+        while(temp > 9)
         {
-            first = first / 10;
-            div = div * 10;
+            temp /= 10;
+            count *= 10;
         }
 
-        int middle = (temp % div) / 10;
+        int first = n;
+        first /= count;
 
-        int result = last * div + middle * 10 + first;
+        int middle = n % count;
+        middle /= 10;
+
+        int result = last * count;
+        result += middle * 10;
+        result += first;
 
         System.out.println(result);
     }
