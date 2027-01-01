@@ -18,3 +18,4 @@ class Demo120 {
         System.out.println("GCD = " + a);
     }
 }
+//
